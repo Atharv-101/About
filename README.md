@@ -5,7 +5,7 @@
 <div align="center">
 
 <!-- YOUR CUSTOM BANNER -->
-<!-- <img src="YOUR_BANNER_URL" width="100%" /> -->
+<img src="7.jpg" width="100%" />
 
 # Hey, I'm Atharv.
 
@@ -50,7 +50,7 @@ Currently, I'm exploring hybrid quantum-classical architectures while building t
 <td width="35%" align="center">
 
 <!-- ADD YOUR PERSONAL PHOTO OR RESEARCHER MEME -->
-<!-- <img src="YOUR_IMAGE_URL" width="280" /> -->
+<img src="1.jpg" width="280" />
 
 <i>Fig. 1 — The researcher in his natural habitat.</i>
 
