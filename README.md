@@ -5,7 +5,7 @@
 <div align="center">
 
 <!-- YOUR CUSTOM BANNER -->
-<img src="7.jpg" width="100%" />
+<img src="6.jpg" width="100%" />
 
 # Hey, I'm Atharv.
 
@@ -99,7 +99,7 @@ class Atharv:
 <td width="45%" align="center">
 
 <!-- ADD A CONFUSED SCIENTIST OR PROGRAMMING MEME -->
-<!-- <img src="YOUR_IMAGE_URL" width="100%" /> -->
+<img src="team_1.jpg" width="100%" />
 
 <i>Simultaneously understanding everything and nothing.</i>
 
